@@ -11,47 +11,44 @@ public:
     }
     string shortestCommonSupersequence(string str1, string str2) {
         vector<vector<int>> dp(str1.size(),vector<int>(str2.size(),-1));
-        vector<bool> st1(str1.size(),false);
-        vector<bool> st2(str2.size(),false);
-        int i=str1.size()-1;
-        int j=str2.size()-1;
-        string s;
         f(str1.size()-1,str2.size()-1,str1,str2,dp);
-        while(i>-1 && j>-1){
-            if(str1[i]==str2[j]){
-                s+=str1[i];
-                st1[i]=true;
-                st2[j]=true;
-                i=i-1;
-                j=j-1;
+        int m=str1.size()-1;
+        int n=str2.size()-1;
+        unordered_map<char,bool> mark1;
+        unordered_map<char,bool> mark2;
+        while(m>-1 && n>-1){
+            if(str1[m]==str2[n]){
+                mark1[str1[m]]=true;
+                mark2[str2[n]]=true;
+                m--;
+                n--;
             }
             else{
                 int up=0;
                 int left=0;
-                if(i>0) up=dp[i-1][j];
-                if(j>0) left=dp[i][j-1]; 
+                if(m>0) up=dp[m-1][n];
+                if(n>0) left=dp[m][n-1];
                 if(up>=left){
-                    i=i-1;
+                    m--;
                 }
-                else j=j-1;
+                else n--;
             }
         }
-        reverse(s.begin(),s.end());
         int k=0;
         int l=0;
         string ans;
         while(k<str1.size() && l<str2.size()){
-            if(!st1[k]){
+            if(mark1[str1[k]] && mark2[str2[l]]){
                 ans+=str1[k];
                 k++;
-            }
-            else if(!st2[l]){
-                ans+=str2[l];
                 l++;
             }
-            else{
+            else if(!mark1[str1[k]]){
                 ans+=str1[k];
                 k++;
+            }
+            else if(!mark2[str2[l]]){
+                ans+=str2[l];
                 l++;
             }
         }
