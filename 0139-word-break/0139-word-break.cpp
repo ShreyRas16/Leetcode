@@ -1,6 +1,6 @@
 class Solution {
 public:
-    bool f(int i,int j,string s,unordered_map<string,bool>& mp,vector<vector<int>>& dp){
+    bool f(int i,int j,string& s,unordered_map<string,bool>& mp,vector<vector<int>>& dp){
         if(i<0 && j<0) return true;
         if(i<0) return false;
         if(j<0) return false; 
