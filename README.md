@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ShreyRas16/Leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/ShreyRas16/Leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/ShreyRas16/Leetcode/tree/master/0127-word-ladder) |
+| [0139-word-break](https://github.com/ShreyRas16/Leetcode/tree/master/0139-word-break) |
 | [0347-top-k-frequent-elements](https://github.com/ShreyRas16/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/ShreyRas16/Leetcode/tree/master/0355-design-twitter) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShreyRas16/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/ShreyRas16/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/ShreyRas16/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0127-word-ladder](https://github.com/ShreyRas16/Leetcode/tree/master/0127-word-ladder) |
+| [0139-word-break](https://github.com/ShreyRas16/Leetcode/tree/master/0139-word-break) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/ShreyRas16/Leetcode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/ShreyRas16/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0516-longest-palindromic-subsequence](https://github.com/ShreyRas16/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/ShreyRas16/Leetcode/tree/master/0120-triangle) |
 | [0130-surrounded-regions](https://github.com/ShreyRas16/Leetcode/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/ShreyRas16/Leetcode/tree/master/0135-candy) |
+| [0139-word-break](https://github.com/ShreyRas16/Leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/ShreyRas16/Leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/ShreyRas16/Leetcode/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/ShreyRas16/Leetcode/tree/master/0213-house-robber-ii) |
@@ -369,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/ShreyRas16/Leetcode/tree/master/0115-distinct-subsequences) |
 | [0120-triangle](https://github.com/ShreyRas16/Leetcode/tree/master/0120-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/ShreyRas16/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/ShreyRas16/Leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/ShreyRas16/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ShreyRas16/Leetcode/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/ShreyRas16/Leetcode/tree/master/0221-maximal-square) |
@@ -608,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ShreyRas16/Leetcode/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/ShreyRas16/Leetcode/tree/master/0139-word-break) |
 ## Combinatorics
 |  |
 | ------- |
@@ -642,4 +647,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/ShreyRas16/Leetcode/tree/master/0044-wildcard-matching) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/ShreyRas16/Leetcode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/ShreyRas16/Leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
